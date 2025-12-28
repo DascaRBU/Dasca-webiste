@@ -1,36 +1,101 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# DASCA Website
+## Data Science Association – Ramdeobaba University
 
-## Getting Started
+This repository contains the official DASCA website built using Next.js and Tailwind CSS. The project follows a structured team workflow for clean and safe collaboration.
 
-First, run the development server:
+## TECH STACK
+
+- **Next.js (JavaScript)**
+- **Tailwind CSS**
+- **Git & GitHub**
+
+## REPOSITORY ACCESS
+
+This repository is private. Only members added to the DASCA GitHub organization/repository can access it. Please accept the GitHub invite before proceeding.
+
+## ONE-TIME SETUP
+
+1. Clone the repository:
+
+```bash
+git clone https://github.com/DascaRBU/Dasca-webiste.git
+cd Dasca-webiste
+```
+
+2. Install dependencies:
+
+```bash
+npm install
+```
+
+All required packages are already defined in `package.json`.
+
+3. Switch to development branch:
+
+```bash
+git checkout dev
+```
+
+4. Start the development server:
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+5. Open the application at:
+[http://localhost:3000](http://localhost:3000)
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+## BRANCH WORKFLOW (IMPORTANT)
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+We follow a **feature → dev → main** workflow.
 
-## Learn More
+- **main**: Stable / production-ready code (protected)
+- **dev**: Integration branch for completed features
+- **feature/**: Individual working branches for each feature
 
-To learn more about Next.js, take a look at the following resources:
+**Do NOT push directly to `main` or `dev`.**
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## HOW TO WORK ON A FEATURE
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+1. Create a new feature branch:
 
-## Deploy on Vercel
+```bash
+git checkout dev
+git pull
+git checkout -b feature/<feature-name>
+```
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+Examples:
+- `feature/navbar`
+- `feature/footer`
+- `feature/about-page`
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+2. Work and commit your changes:
+
+```bash
+git add .
+git commit -m "Add navbar component"
+```
+
+3. Push your branch:
+
+```bash
+git push origin feature/<feature-name>
+```
+
+4. Create a Pull Request:
+Create a Pull Request from your feature branch to `dev`. The project lead will review and merge the changes.
+
+## CONTRIBUTION RULES
+
+- Do not push directly to `main`
+- Do not push directly to `dev`
+- Always work on your own feature branch
+- One feature = one branch = one Pull Request
+- Follow the existing project structure
+
+## NOTES
+
+- `node_modules` is intentionally not included in the repository
+- Always run `npm install` after cloning
+- If you face issues, ask before making major changes
