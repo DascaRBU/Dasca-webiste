@@ -1,0 +1,102 @@
+CONTRIBUTING GUIDE – DASCA WEBSITE
+
+How to work on this project
+
+This document explains how DASCA members should work on the website code.
+Please read this carefully before starting.
+
+🧠 BASIC IDEA (VERY IMPORTANT)
+
+Each person works in their own branch
+Work is first merged into dev
+When everything is ready, dev is merged into main
+🚫 No one works directly on main
+
+🌿 BRANCH MEANING
+
+main
+- Final and stable version of the website
+- 🔒 Protected branch
+- ❌ No direct pushes allowed
+
+dev
+- Working branch
+- Completed features are combined here
+
+feature/*
+- Personal branches for each feature
+- ✅ Every member works here
+
+Examples:
+- feature/navbar
+- feature/footer
+- feature/about-page
+
+🚀 HOW A MEMBER SHOULD START WORKING
+
+1️⃣ Clone the repository (first time only):
+   git clone https://github.com/DascaRBU/Dasca-webiste.git
+   cd Dasca-webiste
+   npm install
+
+2️⃣ Switch to the dev branch:
+   git checkout dev
+   git pull
+
+   This ensures you have the latest code.
+
+🛠️ HOW TO WORK ON A FEATURE (STEP BY STEP)
+
+1️⃣ Create your own feature branch:
+   git checkout -b feature/<feature-name>
+
+   Examples:
+   - feature/navbar
+   - feature/footer
+   - feature/about-page
+
+2️⃣ Make your changes:
+   Edit only the files related to your feature.
+
+3️⃣ Save your work (commit):
+   git add .
+   git commit -m "Add navbar component"
+
+4️⃣ Push your branch to GitHub:
+   git push origin feature/<feature-name>
+
+🔁 CREATING A PULL REQUEST (PR)
+
+After pushing your feature branch:
+
+1. Go to the GitHub repository
+2. Click Pull Requests
+3. Click New Pull Request
+
+   Select:
+   - Base branch: dev
+   - Compare branch: your feature/* branch
+
+   This means you are requesting to merge your feature into dev.
+
+👀 REVIEW AND MERGE PROCESS
+
+- First, the Pull Request (PR) will be reviewed
+- Feedback may be given if changes are needed
+- Once approved, the PR will be merged into dev
+- 🚫 Do NOT merge PRs yourself unless instructed.
+
+🚢 HOW CHANGES REACH main
+
+- Multiple features are merged into dev
+- When everything is stable and tested
+- A PR is created from dev → main
+- ✅ main is updated only through PRs
+
+⚠️ IMPORTANT RULES (MUST FOLLOW)
+
+- ❌ Do NOT push directly to main
+- ❌ Do NOT push directly to dev
+- ✅ Always work on your own feature branch
+- ✅ One feature = one branch = one PR
+- 🔄 Always pull latest changes before starting new work
